@@ -1,0 +1,122 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Common
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 3
+      m_BuildTarget: iPhone
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 3
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 50
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 8
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: e7a3db2029ad54d4e8c6eb26a1c93f9b, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 1fff2c910be596d4295304f50dca50a2: 21300000
+    - ce253f8243fc2cf42a914e1ba78bd8cb: 21300000
+    - 7e21043391138094dbbf1100a3ed28fa: 21300000
+    - a4834d73f2c4e6540b3f0c44b41548d3: 21300000
+    - 67f112253095966448fe7809865accd0: 21300000
+    - cbf2e13582489354cb2176d3113fe4a1: 21300000
+    - e53fceb5a7431634aab65333583983ed: 21300000
+    - 0965f1961ad12f44caf2c84867ac7b4f: 21300000
+    - 9184e1f64c23a3446a248342e01ffbf6: 21300000
+    - c0027b7930920b84286d6d478d537a43: 21300000
+    - da14e80b6a5313a4bb45f9cbef3d213d: 21300000
+    - 05a4d05bd68f37948813b2e3d8500291: 21300000
+    - 683d741cd61a0b74fa2c90a636195155: 21300000
+    - 8fabd34c56e38524cbde4b8c206ea50e: 21300000
+    - e91ffc0dc2bf7fe4797723ce5b447215: 21300000
+    - 4a24b65d6064aba44a819432fa6226d6: 21300000
+    - 6e27a70f7c003684e8297d67a26da92f: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 1fff2c910be596d4295304f50dca50a2, type: 3}
+  - {fileID: 21300000, guid: ce253f8243fc2cf42a914e1ba78bd8cb, type: 3}
+  - {fileID: 21300000, guid: 7e21043391138094dbbf1100a3ed28fa, type: 3}
+  - {fileID: 21300000, guid: a4834d73f2c4e6540b3f0c44b41548d3, type: 3}
+  - {fileID: 21300000, guid: 67f112253095966448fe7809865accd0, type: 3}
+  - {fileID: 21300000, guid: cbf2e13582489354cb2176d3113fe4a1, type: 3}
+  - {fileID: 21300000, guid: e53fceb5a7431634aab65333583983ed, type: 3}
+  - {fileID: 21300000, guid: 0965f1961ad12f44caf2c84867ac7b4f, type: 3}
+  - {fileID: 21300000, guid: 9184e1f64c23a3446a248342e01ffbf6, type: 3}
+  - {fileID: 21300000, guid: c0027b7930920b84286d6d478d537a43, type: 3}
+  - {fileID: 21300000, guid: da14e80b6a5313a4bb45f9cbef3d213d, type: 3}
+  - {fileID: 21300000, guid: 05a4d05bd68f37948813b2e3d8500291, type: 3}
+  - {fileID: 21300000, guid: 683d741cd61a0b74fa2c90a636195155, type: 3}
+  - {fileID: 21300000, guid: 8fabd34c56e38524cbde4b8c206ea50e, type: 3}
+  - {fileID: 21300000, guid: e91ffc0dc2bf7fe4797723ce5b447215, type: 3}
+  - {fileID: 21300000, guid: 4a24b65d6064aba44a819432fa6226d6, type: 3}
+  - {fileID: 21300000, guid: 6e27a70f7c003684e8297d67a26da92f, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - progressbar_40
+  - bg_CardFrame
+  - icon_Goal
+  - icon_Settings
+  - icon_resource_Gem
+  - icon_ArrowBack
+  - icon_Info
+  - bg_Skew_104
+  - ui_pixel_sprite
+  - bg_SkewClaim_104
+  - icon_resource_Coin
+  - icon_Plus
+  - bg_Skew_72
+  - icon_GoalColored
+  - bg_Card
+  - progressbar_24
+  - icon_Continue
+  m_RenderDataMap: {}
+  m_Tag: Common
+  m_IsVariant: 0
